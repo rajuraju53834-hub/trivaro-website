@@ -161,3 +161,24 @@ Open https://validator.w3.org/nu/ and choose **Check by address** (live site) or
 1. Create a GA4 property and web stream, then copy the Measurement ID (`G-…`) into `analytics.ga4MeasurementId`, or put your GTM container ID into `gtmContainerId`.
 2. Rebuild and deploy. Open the site, accept the cookie banner, then check **GA4 → Reports → Realtime** or **DebugView**.
 3. In GA4, go to **Admin → Events** and mark `generate_lead`, `click_phone`, `click_whatsapp` and `click_email` as key events.
+
+---
+
+## 6. Live PageSpeed Insights run (10 December 2026)
+
+Site: https://trivaro-technologies.onrender.com/ (Render). Mobile, Lighthouse 13.7, emulated Moto G Power, slow 4G.
+
+**First run (before fixes):** Accessibility 90, Best Practices 100, SEO 100, Performance **not scored**.
+- FCP 1.1 s, Speed Index 1.2 s, CLS 0.088.
+- LCP and TBT reported **NO_LCP**.
+
+**Root causes found and fixed:**
+1. **NO_LCP.** The testimonial carousel used `scroll-snap-type: x mandatory` together with `scroll-behavior: smooth`. Stripped-down test pages showed that this combination stops Chrome from recording any LCP entry. Removing `scroll-behavior: smooth` from the CSS (the JS still scrolls smoothly) restores LCP. Local check afterwards: LCP was detected on every page tested (H1 element), with CLS 0.000.
+2. **CLS 0.088.** The Switzer webfont loads late and resized the right-anchored "0.8s" hero card. The cards now have a fixed width.
+3. **Contrast.** `--muted` changed from #94A3B8 (about 2.6:1 on white) to #556274 (about 6.2:1). This affects the client names, the sample notes, the pricing note and the footer tagline.
+4. **Links relying on colour.** In-text links are now underlined.
+5. **Touch targets.** The testimonial dots are now 24×24 px hit areas; the dots look the same.
+
+**Not fixable without self-hosting the font:** Fontshare's 7-day cache on its font files ("Use efficient cache lifetimes", about 8 KiB).
+
+**Re-run results after deploying the fixes:** see the next section (added after the run).
