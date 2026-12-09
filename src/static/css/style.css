@@ -205,8 +205,9 @@ body.nav-open { overflow: hidden; }
 }
 .blob { position: absolute; z-index: -1; border-radius: 50%; opacity: .55; pointer-events: none; background: radial-gradient(circle, var(--c, #93B4FF) 0%, transparent 68%); }
 .blob-1 { width: 640px; height: 640px; --c: #93B4FF; top: -160px; right: -80px; }
-.blob-2 { width: 520px; height: 520px; --c: #C4B0FF; bottom: -140px; left: -120px; }
-.blob-3 { width: 420px; height: 420px; --c: #8BE8F5; top: 40%; right: 30%; opacity: .35; }
+/* Blobs are positioned from the top in px (not % or bottom) so a late webfont that changes the hero height cannot move them (CLS). */
+.blob-2 { width: 520px; height: 520px; --c: #C4B0FF; top: 360px; left: -120px; }
+.blob-3 { width: 420px; height: 420px; --c: #8BE8F5; top: 260px; right: 30%; opacity: .35; }
 .hero-grid { display: grid; grid-template-columns: minmax(0, 1.618fr) minmax(0, 1fr); gap: var(--space-6); align-items: center; }
 .hero h1 { font-size: var(--fs-display); margin: var(--space-4) 0 var(--space-4); }
 .hero .lead { margin-bottom: var(--space-5); }
@@ -567,7 +568,7 @@ body.nav-open { overflow: hidden; }
 .page-hero { position: relative; padding: var(--space-7) 0 var(--space-6); overflow: hidden; isolation: isolate; background: var(--surface-alt); border-bottom: 1px solid var(--border); }
 .page-hero::before { content: ""; position: absolute; inset: 0; z-index: -1; background-image: radial-gradient(rgba(37,99,235,.13) 1px, transparent 1px); background-size: 21px 21px; -webkit-mask-image: linear-gradient(90deg, transparent, #000 60%); mask-image: linear-gradient(90deg, transparent, #000 60%); }
 .page-hero .blob-1 { width: 380px; height: 380px; top: -180px; right: -60px; }
-.page-hero .blob-2 { width: 280px; height: 280px; bottom: -200px; left: 30%; }
+.page-hero .blob-2 { width: 280px; height: 280px; top: 160px; left: 30%; }
 .page-hero h1 { margin-bottom: var(--space-4); max-width: 18ch; }
 .page-hero .lead { margin: 0; }
 .breadcrumb { list-style: none; display: flex; flex-wrap: wrap; gap: var(--space-2); font-size: var(--fs-sm); margin-bottom: var(--space-4); }
