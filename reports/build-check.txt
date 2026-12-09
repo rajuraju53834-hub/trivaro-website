@@ -1,0 +1,27 @@
+Trivaro build check - 2026-12-09 23:58 - C:\Users\Raju\AppData\Local\Claude-Data\anthropicpbc.claude_fnn82j28hfe8t\scratch-workspaces\9dc4ba55-587e-4669-bd22-1707be5a7218\cd95f1f2-2044-425c-a04c-935da171d5a1\scratch-2026-12-08-441941\site
+Pages: 20
+
+  home             index.html                                         FAQ schema questions: 0
+  about            about/index.html                                   FAQ schema questions: 0
+  services         services/index.html                                FAQ schema questions: 0
+  svc-web          services/web-application-development/index.html    FAQ schema questions: 4
+  svc-android      services/android-app-development/index.html        FAQ schema questions: 4
+  svc-static       services/static-website-development/index.html     FAQ schema questions: 3
+  svc-dynamic      services/dynamic-website-development/index.html    FAQ schema questions: 3
+  svc-design       services/ui-ux-design/index.html                   FAQ schema questions: 3
+  svc-seo          services/seo-services/index.html                   FAQ schema questions: 4
+  svc-responsive   services/responsive-web-design/index.html          FAQ schema questions: 3
+  svc-support      services/website-maintenance-support/index.html    FAQ schema questions: 3
+  process          how-we-work/index.html                             FAQ schema questions: 0
+  portfolio        portfolio/index.html                               FAQ schema questions: 0
+  pricing          pricing/index.html                                 FAQ schema questions: 4
+  contact          contact/index.html                                 FAQ schema questions: 0
+  faq              faq/index.html                                     FAQ schema questions: 14
+  careers          careers/index.html                                 FAQ schema questions: 0
+  privacy          privacy-policy/index.html                          FAQ schema questions: 0
+  terms            terms-and-conditions/index.html                    FAQ schema questions: 0
+  404              404.html                                           FAQ schema questions: 0
+
+PROBLEMS (0):
+
+NOTES (0):

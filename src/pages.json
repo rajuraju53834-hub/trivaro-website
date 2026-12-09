@@ -1,0 +1,166 @@
+[
+  {
+    "key": "home", "path": "/", "pageType": "WebPage", "hero": false, "priority": "1.0", "changefreq": "weekly",
+    "title": "Web & Android App Development Company | Trivaro Technologies",
+    "description": "Trivaro Technologies builds custom web applications, Android apps and fast, responsive business websites, with UI/UX design and technical SEO included.",
+    "breadcrumb": "Home"
+  },
+  {
+    "key": "about", "path": "/about/", "pageType": "AboutPage", "priority": "0.7", "changefreq": "monthly",
+    "title": "About Trivaro Technologies | Founder-Led Software Studio",
+    "description": "Meet the three founders of Trivaro Technologies, a founder-led software studio in Bengaluru building web apps, Android apps and websites for growing teams.",
+    "breadcrumb": "About Us", "eyebrow": "About Trivaro",
+    "h1": "Three founders. One obsession: products that work.",
+    "intro": "We are a small, senior team of engineers and designers who treat every client project as if our own name is on the product. Because it is."
+  },
+  {
+    "key": "services", "path": "/services/", "pageType": "CollectionPage", "priority": "0.9", "changefreq": "monthly",
+    "title": "Software Development Services | Trivaro Technologies",
+    "description": "Explore Trivaro's software development services: web applications, Android apps, static and dynamic websites, UI/UX design, SEO and website maintenance.",
+    "breadcrumb": "Services", "eyebrow": "Services",
+    "h1": "Software development services for growing businesses",
+    "intro": "Eight focused services, one senior team. Pick the one you need today and we will make sure it fits with everything you add tomorrow."
+  },
+  {
+    "key": "svc-web", "path": "/services/web-application-development/", "parent": "services", "pageType": "WebPage", "priority": "0.9", "changefreq": "monthly",
+    "title": "Custom Web Application Development | Trivaro Technologies",
+    "description": "Custom web application development for dashboards, SaaS products and customer portals, built with React, Node.js and cloud hosting by Trivaro.",
+    "breadcrumb": "Web Application Development", "eyebrow": "Web application development",
+    "h1": "Custom web application development",
+    "intro": "Dashboards, SaaS products, booking engines and internal tools, designed around your workflow and engineered to stay fast as you grow.",
+    "service": { "name": "Custom Web Application Development", "serviceType": "Web application development" }
+  },
+  {
+    "key": "svc-android", "path": "/services/android-app-development/", "parent": "services", "pageType": "WebPage", "priority": "0.9", "changefreq": "monthly",
+    "title": "Android App Development Company | Trivaro Technologies",
+    "description": "Native Android app development in Kotlin and Jetpack Compose, from Figma prototype to Play Store launch, with payments, push and offline support.",
+    "breadcrumb": "Android App Development", "eyebrow": "Android app development",
+    "h1": "Android app development, from idea to Play Store",
+    "intro": "Native Kotlin apps that open fast, work on patchy networks and feel at home on every Android phone your customers carry.",
+    "service": { "name": "Android App Development", "serviceType": "Mobile application development" }
+  },
+  {
+    "key": "svc-static", "path": "/services/static-website-development/", "parent": "services", "pageType": "WebPage", "priority": "0.8", "changefreq": "monthly",
+    "title": "Static Website Development Services | Trivaro Technologies",
+    "description": "Fast, secure static websites for consultants, clinics and small businesses. Custom design, sub-second loading, basic SEO and low-cost hosting included.",
+    "breadcrumb": "Static Website Development", "eyebrow": "Static website development",
+    "h1": "Static website development for fast, low-maintenance sites",
+    "intro": "Pre-built HTML pages served from a global CDN: nothing to hack, nothing to update, and pages that appear almost instantly.",
+    "service": { "name": "Static Website Development", "serviceType": "Website development" }
+  },
+  {
+    "key": "svc-dynamic", "path": "/services/dynamic-website-development/", "parent": "services", "pageType": "WebPage", "priority": "0.8", "changefreq": "monthly",
+    "title": "Dynamic Website Development with CMS | Trivaro Technologies",
+    "description": "Dynamic websites with an easy CMS, blog, bookings or product catalogue, so your team can publish updates without a developer. Built by Trivaro.",
+    "breadcrumb": "Dynamic Website Development", "eyebrow": "Dynamic website development",
+    "h1": "Dynamic website development your team can update",
+    "intro": "Content-managed websites with blogs, bookings, catalogues and member areas, plus an admin panel that anyone on your team can use.",
+    "service": { "name": "Dynamic Website Development", "serviceType": "Website development" }
+  },
+  {
+    "key": "svc-design", "path": "/services/ui-ux-design/", "parent": "services", "pageType": "WebPage", "priority": "0.8", "changefreq": "monthly",
+    "title": "UI/UX Design Services & Figma Prototypes | Trivaro",
+    "description": "UI/UX design services: user research, wireframes, interactive Figma prototypes and design systems that make websites and apps easier to use.",
+    "breadcrumb": "UI/UX Design", "eyebrow": "UI/UX design services",
+    "h1": "UI/UX design services and Figma prototypes",
+    "intro": "We design the experience before anyone writes code, so you can click through your product, test it with real users and approve it with confidence.",
+    "service": { "name": "UI/UX Design", "serviceType": "User experience design" }
+  },
+  {
+    "key": "svc-seo", "path": "/services/seo-services/", "parent": "services", "pageType": "WebPage", "priority": "0.9", "changefreq": "monthly",
+    "title": "SEO Services & Technical SEO Audits | Trivaro Technologies",
+    "description": "Technical SEO audits, keyword research, on-page optimisation, local SEO and monthly reporting to grow organic traffic from Google, without false promises.",
+    "breadcrumb": "SEO Services", "eyebrow": "SEO services",
+    "h1": "SEO services built on solid technical foundations",
+    "intro": "We fix what stops Google from understanding your site, then create the pages and content your customers are actually searching for.",
+    "service": { "name": "Search Engine Optimisation (SEO)", "serviceType": "Search engine optimization" }
+  },
+  {
+    "key": "svc-responsive", "path": "/services/responsive-web-design/", "parent": "services", "pageType": "WebPage", "priority": "0.8", "changefreq": "monthly",
+    "title": "Responsive Website Design and Development | Trivaro",
+    "description": "Responsive website design and redesign that works on every phone, tablet and desktop, tested on real devices and built to meet accessibility standards.",
+    "breadcrumb": "Responsive Web Design", "eyebrow": "Responsive web design",
+    "h1": "Responsive web design that works on every screen",
+    "intro": "Most of your visitors arrive on a phone. We design mobile-first and test on real devices, so every page reads well and every button is easy to tap.",
+    "service": { "name": "Responsive Web Design", "serviceType": "Web design" }
+  },
+  {
+    "key": "svc-support", "path": "/services/website-maintenance-support/", "parent": "services", "pageType": "WebPage", "priority": "0.7", "changefreq": "monthly",
+    "title": "Website Maintenance & Support Plans | Trivaro Technologies",
+    "description": "Monthly website and app maintenance: updates, daily backups, uptime and security monitoring, bug fixes and small improvements, with clear response times.",
+    "breadcrumb": "Maintenance & Support", "eyebrow": "Website maintenance and support",
+    "h1": "Website maintenance and support plans",
+    "intro": "Launch day is the beginning. We keep your website or app updated, backed up, secure and improving every month.",
+    "service": { "name": "Website Maintenance and Support", "serviceType": "Website maintenance" }
+  },
+  {
+    "key": "process", "path": "/how-we-work/", "pageType": "WebPage", "priority": "0.8", "changefreq": "monthly",
+    "title": "How We Work: Our 8-Step Development Process | Trivaro",
+    "description": "See how Trivaro delivers every project in eight steps: requirements, Figma prototype, client approval, frontend, backend, testing, demo and deployment.",
+    "breadcrumb": "How We Work", "eyebrow": "Our process",
+    "h1": "Our 8-step development process, from idea to launch",
+    "intro": "No black boxes. Eight transparent steps, with your approval at every milestone, so you always know what is happening and what comes next."
+  },
+  {
+    "key": "portfolio", "path": "/portfolio/", "pageType": "CollectionPage", "priority": "0.8", "changefreq": "monthly",
+    "title": "Web & App Development Portfolio | Trivaro Technologies",
+    "description": "Browse Trivaro's portfolio of web applications, Android apps, websites and SEO projects, with the problem, our solution and the result for each one.",
+    "breadcrumb": "Portfolio", "eyebrow": "Our work",
+    "h1": "Web and app development portfolio",
+    "intro": "A selection of recent projects across web apps, Android, websites and SEO. Open any project to read the case study."
+  },
+  {
+    "key": "pricing", "path": "/pricing/", "pageType": "WebPage", "priority": "0.9", "changefreq": "monthly",
+    "title": "Website & App Development Pricing | Trivaro Technologies",
+    "description": "Transparent pricing for static websites, dynamic websites with SEO, web applications and Android apps. Compare plans, features and care plan add-ons.",
+    "breadcrumb": "Pricing", "eyebrow": "Pricing",
+    "h1": "Website and app development pricing",
+    "intro": "Choose a starting package, or tell us what you need and we will send a fixed quote. Every plan includes design, development, testing and launch."
+  },
+  {
+    "key": "contact", "path": "/contact/", "pageType": "ContactPage", "priority": "0.8", "changefreq": "yearly", "noCta": true,
+    "title": "Contact Us for a Free Project Quote | Trivaro Technologies",
+    "description": "Tell Trivaro about your website, web app, Android app or SEO project. A founder replies within one business day with next steps and a ballpark estimate.",
+    "breadcrumb": "Contact", "eyebrow": "Contact",
+    "h1": "Contact us about your project",
+    "intro": "Share a few details and we will get back within one business day with next steps, questions and a ballpark estimate."
+  },
+  {
+    "key": "faq", "path": "/faq/", "pageType": "WebPage", "priority": "0.6", "changefreq": "monthly",
+    "title": "Website & App Development FAQs | Trivaro Technologies",
+    "description": "Answers to common questions about Trivaro's services, pricing, project timelines, our development process, code ownership and support after launch.",
+    "breadcrumb": "FAQ", "eyebrow": "Help centre",
+    "h1": "Frequently asked questions",
+    "intro": "Everything you might want to know before starting a project with us. Cannot find your answer? Just ask."
+  },
+  {
+    "key": "careers", "path": "/careers/", "pageType": "WebPage", "priority": "0.5", "changefreq": "monthly",
+    "title": "Careers in Web & App Development | Trivaro Technologies",
+    "description": "Join Trivaro Technologies in Bengaluru. Explore roles in full-stack, Android and SEO, our hybrid culture, learning budget and simple hiring process.",
+    "breadcrumb": "Careers", "eyebrow": "Careers",
+    "h1": "Careers at Trivaro Technologies",
+    "intro": "We are a growing team that values craft, ownership and kindness. If that sounds like you, we would love to hear from you."
+  },
+  {
+    "key": "privacy", "path": "/privacy-policy/", "pageType": "WebPage", "priority": "0.3", "changefreq": "yearly",
+    "title": "Privacy Policy | How Trivaro Technologies Uses Your Data",
+    "description": "How Trivaro Technologies collects, uses, stores and protects personal information from website visitors and clients, and the privacy rights you have.",
+    "breadcrumb": "Privacy Policy", "eyebrow": "Legal",
+    "h1": "Privacy Policy",
+    "intro": "Your privacy matters to us. This policy explains what we collect, why we collect it and the choices you have."
+  },
+  {
+    "key": "terms", "path": "/terms-and-conditions/", "pageType": "WebPage", "priority": "0.3", "changefreq": "yearly",
+    "title": "Terms & Conditions for Our Services | Trivaro Technologies",
+    "description": "The terms that govern use of the Trivaro Technologies website and our services, including quotes, payments, ownership, revisions, warranty and liability.",
+    "breadcrumb": "Terms & Conditions", "eyebrow": "Legal",
+    "h1": "Terms and Conditions",
+    "intro": "Please read these terms carefully before using our website or engaging our services."
+  },
+  {
+    "key": "404", "path": "/404.html", "pageType": "WebPage", "hero": false, "noCta": true, "noindex": true,
+    "title": "Page Not Found | Trivaro Technologies",
+    "description": "Sorry, the page you were looking for could not be found. It may have moved. Return to the Trivaro Technologies home page or browse our services.",
+    "breadcrumb": "Page not found"
+  }
+]

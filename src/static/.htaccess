@@ -1,0 +1,59 @@
+# Apache / cPanel hosting (Hostinger, GoDaddy, BigRock, etc.)
+Options -Indexes -MultiViews
+DirectoryIndex index.html
+ErrorDocument 404 /404.html
+
+<IfModule mod_rewrite.c>
+  RewriteEngine On
+
+  # Force HTTPS and the www host (change if your canonical domain has no www)
+  RewriteCond %{HTTPS} off [OR]
+  RewriteCond %{HTTP_HOST} !^www\. [NC]
+  RewriteRule ^ https://www.trivaro.tech%{REQUEST_URI} [L,R=301]
+
+  # Old .html URLs -> clean URLs
+  RewriteRule ^index\.html$            /                        [L,R=301]
+  RewriteRule ^about\.html$            /about/                  [L,R=301]
+  RewriteRule ^services\.html$         /services/               [L,R=301]
+  RewriteRule ^process\.html$          /how-we-work/            [L,R=301]
+  RewriteRule ^portfolio\.html$        /portfolio/              [L,R=301]
+  RewriteRule ^pricing\.html$          /pricing/                [L,R=301]
+  RewriteRule ^contact\.html$          /contact/                [L,R=301]
+  RewriteRule ^faq\.html$              /faq/                    [L,R=301]
+  RewriteRule ^careers\.html$          /careers/                [L,R=301]
+  RewriteRule ^privacy-policy\.html$   /privacy-policy/         [L,R=301]
+  RewriteRule ^terms\.html$            /terms-and-conditions/   [L,R=301]
+
+  # Add a trailing slash to folder URLs (/about -> /about/)
+  RewriteCond %{REQUEST_FILENAME} -d
+  RewriteRule ^(.*[^/])$ /$1/ [L,R=301]
+</IfModule>
+
+<IfModule mod_brotli.c>
+  AddOutputFilterByType BROTLI_COMPRESS text/html text/css application/javascript text/javascript application/json image/svg+xml application/xml text/plain application/manifest+json
+</IfModule>
+<IfModule mod_deflate.c>
+  AddOutputFilterByType DEFLATE text/html text/css application/javascript text/javascript application/json image/svg+xml application/xml text/plain application/manifest+json
+</IfModule>
+
+<IfModule mod_expires.c>
+  ExpiresActive On
+  ExpiresByType text/html "access plus 0 seconds"
+  ExpiresByType text/css "access plus 1 year"
+  ExpiresByType application/javascript "access plus 1 year"
+  ExpiresByType text/javascript "access plus 1 year"
+  ExpiresByType image/png "access plus 1 month"
+  ExpiresByType image/jpeg "access plus 1 month"
+  ExpiresByType image/webp "access plus 1 month"
+  ExpiresByType image/avif "access plus 1 month"
+  ExpiresByType image/svg+xml "access plus 1 month"
+</IfModule>
+
+<IfModule mod_headers.c>
+  Header always set X-Content-Type-Options "nosniff"
+  Header always set Referrer-Policy "strict-origin-when-cross-origin"
+  Header always set X-Frame-Options "SAMEORIGIN"
+  Header always set Strict-Transport-Security "max-age=31536000; includeSubDomains"
+</IfModule>
+
+AddType application/manifest+json .webmanifest

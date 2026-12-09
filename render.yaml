@@ -1,0 +1,33 @@
+# Render Blueprint: free static site that serves the prebuilt site/ folder.
+# Render can't run PowerShell, so build locally first (build.ps1), then commit site/ and push.
+services:
+  - type: web
+    name: trivaro-technologies
+    runtime: static
+    buildCommand: echo "Serving prebuilt site/ folder"
+    staticPublishPath: ./site
+    pullRequestPreviewsEnabled: false
+    # Old URLs -> new clean URLs (permanent redirects). /404.html is served automatically for unknown paths.
+    routes:
+      - { type: redirect, source: /about.html, destination: /about/ }
+      - { type: redirect, source: /services.html, destination: /services/ }
+      - { type: redirect, source: /process.html, destination: /how-we-work/ }
+      - { type: redirect, source: /portfolio.html, destination: /portfolio/ }
+      - { type: redirect, source: /pricing.html, destination: /pricing/ }
+      - { type: redirect, source: /contact.html, destination: /contact/ }
+      - { type: redirect, source: /faq.html, destination: /faq/ }
+      - { type: redirect, source: /careers.html, destination: /careers/ }
+      - { type: redirect, source: /privacy-policy.html, destination: /privacy-policy/ }
+      - { type: redirect, source: /terms.html, destination: /terms-and-conditions/ }
+      - { type: redirect, source: /process/, destination: /how-we-work/ }
+      - { type: redirect, source: /terms/, destination: /terms-and-conditions/ }
+      - { type: redirect, source: /privacy/, destination: /privacy-policy/ }
+    headers:
+      - { path: /*, name: X-Content-Type-Options, value: nosniff }
+      - { path: /*, name: Referrer-Policy, value: strict-origin-when-cross-origin }
+      - { path: /*, name: X-Frame-Options, value: SAMEORIGIN }
+      - { path: /*, name: Permissions-Policy, value: "camera=(), microphone=(), geolocation=(), interest-cohort=()" }
+      - { path: /*, name: Strict-Transport-Security, value: "max-age=31536000; includeSubDomains" }
+      - { path: /css/*, name: Cache-Control, value: "public, max-age=31536000, immutable" }
+      - { path: /js/*, name: Cache-Control, value: "public, max-age=31536000, immutable" }
+      - { path: /assets/*, name: Cache-Control, value: "public, max-age=2592000" }

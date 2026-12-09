@@ -1,0 +1,18 @@
+# Netlify / Cloudflare Pages redirects. 301 = permanent (passes link equity).
+# Old flat .html URLs from the first version of the site -> clean URLs
+/index.html            /                                   301
+/about.html            /about/                             301
+/services.html         /services/                          301
+/process.html          /how-we-work/                       301
+/portfolio.html        /portfolio/                         301
+/pricing.html          /pricing/                           301
+/contact.html          /contact/                           301
+/faq.html              /faq/                               301
+/careers.html          /careers/                           301
+/privacy-policy.html   /privacy-policy/                    301
+/terms.html            /terms-and-conditions/              301
+/process/              /how-we-work/                       301
+/terms/                /terms-and-conditions/              301
+/privacy/              /privacy-policy/                    301
+# Add future URL changes here: /old-path/  /new-path/  301
+# Unknown URLs are served /404.html with a real 404 status automatically by Netlify and Cloudflare Pages.

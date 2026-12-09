@@ -1,0 +1,82 @@
+<div class="contact-grid">
+  <div class="form-card reveal">
+    <form class="contact-form" novalidate>
+      <div class="form-grid">
+        <div class="field">
+          <label for="cf-name">Full name <span class="req" aria-hidden="true">*</span></label>
+          <input id="cf-name" name="name" type="text" autocomplete="name" required aria-describedby="cf-name-err">
+          <span class="error" id="cf-name-err"></span>
+        </div>
+        <div class="field">
+          <label for="cf-email">Email <span class="req" aria-hidden="true">*</span></label>
+          <input id="cf-email" name="email" type="email" autocomplete="email" required aria-describedby="cf-email-err">
+          <span class="error" id="cf-email-err"></span>
+        </div>
+        <div class="field">
+          <label for="cf-phone">Phone <span class="opt">(optional)</span></label>
+          <input id="cf-phone" name="phone" type="tel" autocomplete="tel" aria-describedby="cf-phone-err">
+          <span class="error" id="cf-phone-err"></span>
+        </div>
+        <div class="field">
+          <label for="cf-company">Company <span class="opt">(optional)</span></label>
+          <input id="cf-company" name="company" type="text" autocomplete="organization">
+        </div>
+        <div class="field">
+          <label for="cf-service">Service needed <span class="req" aria-hidden="true">*</span></label>
+          <select id="cf-service" name="service" required aria-describedby="cf-service-err">
+            <option value="">Select a service</option>
+            <option>Web Application</option>
+            <option>Android App</option>
+            <option>Static Website</option>
+            <option>Dynamic Website</option>
+            <option>UI/UX Design</option>
+            <option>SEO &amp; Google Ranking</option>
+            <option>Maintenance &amp; Support</option>
+            <option>Not sure yet</option>
+          </select>
+          <span class="error" id="cf-service-err"></span>
+        </div>
+        <div class="field">
+          <label for="cf-budget">Budget range <span class="req" aria-hidden="true">*</span></label>
+          <select id="cf-budget" name="budget" required aria-describedby="cf-budget-err">
+            <option value="">Select a budget</option>
+            <option>Under $500</option>
+            <option>$500 – $1,500</option>
+            <option>$1,500 – $4,000</option>
+            <option>$4,000 – $10,000</option>
+            <option>$10,000+</option>
+          </select>
+          <span class="error" id="cf-budget-err"></span>
+        </div>
+        <div class="field full">
+          <label for="cf-message">Project details <span class="req" aria-hidden="true">*</span></label>
+          <textarea id="cf-message" name="message" required placeholder="What are you building, who is it for and when do you need it?" aria-describedby="cf-message-err"></textarea>
+          <span class="error" id="cf-message-err"></span>
+        </div>
+        <div class="field full consent-wrap">
+          <label class="consent"><input type="checkbox" name="consent" aria-describedby="cf-consent-err"> <span>I agree to the <a href="{{u:privacy}}">Privacy Policy</a> and to Trivaro contacting me about my enquiry.</span></label>
+          <span class="error" id="cf-consent-err"></span>
+        </div>
+      </div>
+      <div class="form-foot">
+        <small>{{i:lock:icon-sm}} Your details are safe. We never share them.</small>
+        <button class="btn btn-primary" type="submit">Send Message {{i:arrow:icon-arrow}}</button>
+      </div>
+    </form>
+  </div>
+  <aside class="info-card reveal" aria-label="Contact information">
+    <h3 class="h4">Talk to a founder, not a sales bot.</h3>
+    <p>Prefer email or a quick call? Reach us directly. Every enquiry is answered by one of the three founders.</p>
+    <ul class="info-list">
+      <li><span class="ib">{{i:mail}}</span><div><strong>Email</strong><a href="mailto:hello@trivaro.tech">hello@trivaro.tech</a></div></li>
+      <li><span class="ib">{{i:phone}}</span><div><strong>Phone / WhatsApp</strong><a href="tel:+919876543210">+91 98765 43210</a></div></li>
+      <li><span class="ib">{{i:pin}}</span><div><strong>Office</strong><span>HSR Layout, Bengaluru, Karnataka 560102, India</span></div></li>
+      <li><span class="ib">{{i:clock}}</span><div><strong>Working hours</strong><span>Mon – Sat, 9:30 AM – 7:00 PM IST</span></div></li>
+    </ul>
+    <!-- Replace with a Google Maps embed: <iframe src="https://www.google.com/maps/embed?pb=..." loading="lazy" title="Office location"></iframe> -->
+    <figure class="map" style="margin:0" aria-label="Map placeholder showing office location">
+      <span class="pin"><svg class="icon" aria-hidden="true"><use href="#i-pin"/></svg></span>
+      <figcaption>Map placeholder · HSR Layout</figcaption>
+    </figure>
+  </aside>
+</div>

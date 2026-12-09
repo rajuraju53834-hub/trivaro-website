@@ -1,0 +1,75 @@
+<div class="filters" role="group" aria-label="Filter projects">
+  <button class="filter-btn active" type="button" data-filter="all" aria-pressed="true">All</button>
+  <button class="filter-btn" type="button" data-filter="webapp" aria-pressed="false">Web App</button>
+  <button class="filter-btn" type="button" data-filter="android" aria-pressed="false">Android</button>
+  <button class="filter-btn" type="button" data-filter="website" aria-pressed="false">Website</button>
+  <button class="filter-btn" type="button" data-filter="seo" aria-pressed="false">SEO</button>
+</div>
+<div class="grid grid-3">
+  <article class="card project reveal" data-cat="webapp" data-thumb="thumb-1" data-label="Web App" data-title="LedgerLeaf: SaaS invoicing dashboard"
+    data-problem="A fintech startup needed a modern invoicing platform for freelancers, but their MVP was slow and confusing."
+    data-solution="We redesigned the UX in Figma, rebuilt the frontend in React and added a Node.js API with role-based access and Stripe billing."
+    data-result="Onboarding time dropped 62%, page loads are under one second and paying customers grew 3x in two quarters."
+    data-stack="React, Node.js, PostgreSQL, Stripe, AWS">
+    <div class="thumb thumb-1"><div class="t-screen"><i></i><i></i><i></i><i class="blk"></i></div></div>
+    <div class="project-body"><span class="tag">Web App</span><h3 class="h5"><button class="project-open" type="button" aria-haspopup="dialog">LedgerLeaf</button></h3><p>SaaS invoicing dashboard for freelancers.</p></div>
+  </article>
+  <article class="card project reveal" data-cat="android" data-thumb="thumb-2" data-label="Android" data-title="QuickCart: grocery delivery app"
+    data-problem="A regional grocery chain wanted to take orders on mobile but had no in-house tech team."
+    data-solution="We built a native Kotlin Android app with live order tracking, UPI payments and a web admin for store staff."
+    data-result="Launched with a 4.7 Play Store rating and 25,000 downloads in the first three months."
+    data-stack="Kotlin, Jetpack Compose, Firebase, Node.js">
+    <div class="thumb thumb-2"><div class="t-screen phone"><i></i><i class="blk"></i><i></i></div></div>
+    <div class="project-body"><span class="tag">Android</span><h3 class="h5"><button class="project-open" type="button" aria-haspopup="dialog">QuickCart</button></h3><p>Grocery ordering and delivery tracking app.</p></div>
+  </article>
+  <article class="card project reveal" data-cat="website" data-thumb="thumb-3" data-label="Website" data-title="Bloom Wellness: booking website"
+    data-problem="A yoga and wellness studio was losing bookings to a slow, outdated website that did not work on phones."
+    data-solution="A fast, mobile-first dynamic site with class schedules, online booking and an easy CMS for the team."
+    data-result="Mobile bookings doubled and bounce rate fell from 71% to 34%."
+    data-stack="Next.js, Headless CMS, Vercel">
+    <div class="thumb thumb-3"><div class="t-screen"><i></i><i class="blk"></i><i></i><i></i></div></div>
+    <div class="project-body"><span class="tag">Website</span><h3 class="h5"><button class="project-open" type="button" aria-haspopup="dialog">Bloom Wellness</button></h3><p>Dynamic website with online class booking.</p></div>
+  </article>
+  <article class="card project reveal" data-cat="seo" data-thumb="thumb-4" data-label="SEO" data-title="Apex Dental: local SEO campaign"
+    data-problem="A multi-location dental clinic was invisible on Google for high-intent local searches."
+    data-solution="Technical SEO audit, schema markup, location landing pages, Google Business Profile optimisation and monthly content."
+    data-result="Top-3 rankings for 18 target keywords and 140% more calls from Google in four months."
+    data-stack="Search Console, GA4, Schema.org, Ahrefs">
+    <div class="thumb thumb-4"><div class="t-screen"><i></i><i></i><i class="blk"></i></div></div>
+    <div class="project-body"><span class="tag">SEO</span><h3 class="h5"><button class="project-open" type="button" aria-haspopup="dialog">Apex Dental Care</button></h3><p>Local SEO and Google ranking campaign.</p></div>
+  </article>
+  <article class="card project reveal" data-cat="webapp" data-thumb="thumb-5" data-label="Web App" data-title="FleetLine: logistics tracking portal"
+    data-problem="A logistics company managed 300+ vehicles with spreadsheets and phone calls."
+    data-solution="A real-time fleet portal with GPS maps, driver assignments, alerts and a reporting dashboard."
+    data-result="Dispatch time cut by 45% and fuel costs reduced by 12% in the first year."
+    data-stack="Vue.js, Laravel, MySQL, Google Maps API">
+    <div class="thumb thumb-5"><div class="t-screen"><i></i><i class="blk"></i><i></i></div></div>
+    <div class="project-body"><span class="tag">Web App</span><h3 class="h5"><button class="project-open" type="button" aria-haspopup="dialog">FleetLine Logistics</button></h3><p>Real-time vehicle tracking portal.</p></div>
+  </article>
+  <article class="card project reveal" data-cat="website" data-thumb="thumb-6" data-label="Website" data-title="UrbanNest: interior design portfolio"
+    data-problem="An interior design firm needed a premium portfolio to win high-end residential clients."
+    data-solution="A lightning-fast static site with large galleries, project stories and an enquiry funnel."
+    data-result="Perfect 100 Lighthouse performance score and 3x more qualified leads per month."
+    data-stack="Astro, Tailwind CSS, Netlify">
+    <div class="thumb thumb-6"><div class="t-screen"><i></i><i></i><i class="blk"></i></div></div>
+    <div class="project-body"><span class="tag">Website</span><h3 class="h5"><button class="project-open" type="button" aria-haspopup="dialog">UrbanNest Interiors</button></h3><p>Static portfolio website for a design studio.</p></div>
+  </article>
+</div>
+<p class="sample-note">Sample projects for layout. Replace them with your real case studies.</p>
+
+<div class="modal" id="case-modal" role="dialog" aria-modal="true" aria-labelledby="case-title" aria-hidden="true">
+  <div class="modal-box">
+    <button class="modal-close" type="button" aria-label="Close case study">{{i:x}}</button>
+    <div class="thumb"></div>
+    <div class="modal-content">
+      <span class="tag" id="case-tag"></span>
+      <h3 id="case-title" class="h3" style="margin-top:13px">Case study</h3>
+      <div class="case-grid">
+        <div><h4 class="h6">Problem</h4><p id="case-problem"></p></div>
+        <div><h4 class="h6">Solution</h4><p id="case-solution"></p></div>
+        <div><h4 class="h6">Result</h4><p id="case-result"></p></div>
+      </div>
+      <div id="case-stack" class="stack-logos" style="margin:21px 0 0"></div>
+    </div>
+  </div>
+</div>

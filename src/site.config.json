@@ -1,0 +1,73 @@
+{
+  "_readme": "Single source of truth for SEO, schema and tracking. Only fill values that are TRUE and VERIFIED. Empty values are left out of the HTML and structured data automatically.",
+
+  "environment": "production",
+  "_environment_help": "production = indexable. staging = noindex on every page + robots.txt blocks all crawling.",
+
+  "siteUrl": "https://trivaro-technologies.onrender.com",
+  "_siteUrl_help": "Absolute production origin, no trailing slash. Used for canonical, Open Graph, sitemap and schema. Update before launch if the domain differs.",
+
+  "siteName": "Trivaro Technologies",
+  "language": "en",
+  "locale": "en_IN",
+  "themeColor": "#2563EB",
+  "description": "Trivaro Technologies is a software development company that designs and builds web applications, Android apps, websites and SEO programmes for growing businesses.",
+  "logo": "/assets/icons/trivaro-logo-512.png",
+  "defaultShareImage": "/assets/og/trivaro-technologies-og.jpg",
+  "shareImageWidth": 1200,
+  "shareImageHeight": 630,
+  "twitterHandle": "",
+
+  "foundingDate": "",
+  "_foundingDate_help": "ISO date like 2025-01-15. Leave empty until verified.",
+
+  "contact": {
+    "verified": false,
+    "_help": "Set verified=true only when email and phone below are real. Until then they are NOT added to structured data.",
+    "email": "hello@trivaro.tech",
+    "telephone": "+91-98765-43210",
+    "contactType": "sales",
+    "areaServed": ["IN", "Worldwide"],
+    "availableLanguage": ["English", "Hindi"]
+  },
+
+  "localBusiness": {
+    "enabled": false,
+    "_help": "Enable ONLY with a genuine, staffed physical address that customers can verify (it should match your Google Business Profile).",
+    "streetAddress": "",
+    "addressLocality": "Bengaluru",
+    "addressRegion": "Karnataka",
+    "postalCode": "",
+    "addressCountry": "IN",
+    "latitude": "",
+    "longitude": "",
+    "openingHours": [
+      { "days": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"], "opens": "09:30", "closes": "19:00" }
+    ],
+    "priceRange": "$$"
+  },
+
+  "social": {
+    "linkedin": "",
+    "github": "",
+    "x": "",
+    "instagram": "",
+    "_help": "Full profile URLs. Filled ones appear in the footer and in Organization.sameAs."
+  },
+
+  "verification": {
+    "google": "",
+    "bing": "",
+    "_help": "Paste only the content value of the verification meta tag (not the whole tag)."
+  },
+
+  "analytics": {
+    "ga4MeasurementId": "",
+    "gtmContainerId": "",
+    "requireConsent": true,
+    "_help": "e.g. G-XXXXXXXXXX and/or GTM-XXXXXXX. With requireConsent=true nothing loads until the visitor clicks Accept in the cookie banner."
+  },
+
+  "formEndpoint": "",
+  "_formEndpoint_help": "e.g. https://formspree.io/f/xxxxxxx . Empty = demo mode (validates but does not send)."
+}
