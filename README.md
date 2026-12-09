@@ -94,6 +94,7 @@ Testimonials are samples, so **no `Review` or `AggregateRating` is emitted**. Sc
 - Use descriptive file names (`android-grocery-app-case-study.webp`, not `IMG_0042.jpg`) and alt text that describes the image.
 
 ## Deploy
+- **Render (current setup):** push this repo to GitHub, then in Render choose **New → Blueprint** and pick the repo. `render.yaml` publishes `site/` with the redirects and headers. Render can't run PowerShell, so always run `build.ps1` locally and commit `site/` before pushing. Render serves `/404.html` with a 404 status automatically.
 - **Netlify / Cloudflare Pages:** publish `site/`. `_redirects` and `_headers` are applied automatically.
 - **Vercel:** publish `site/`. `vercel.json` sets clean URLs, redirects and headers.
 - **Apache / cPanel:** upload `site/` to `public_html`. `.htaccess` handles HTTPS + www, 301s, the 404 page, compression and caching.
