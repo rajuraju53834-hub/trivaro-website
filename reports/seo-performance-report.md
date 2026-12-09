@@ -181,4 +181,20 @@ Site: https://trivaro-technologies.onrender.com/ (Render). Mobile, Lighthouse 13
 
 **Not fixable without self-hosting the font:** Fontshare's 7-day cache on its font files ("Use efficient cache lifetimes", about 8 KiB).
 
-**Re-run results after deploying the fixes:** see the next section (added after the run).
+6. **A second CLS source, found after fix 1 made LCP measurable.** The cyan hero background blob was positioned at `top: 40%` of the hero, so it moved when the webfont changed the hero's height (CLS 0.155). The hero blobs are now positioned with fixed `top` pixel offsets.
+
+### Final PageSpeed Insights results (home page, 10 Dec 2026, after both deploys)
+
+| | Performance | Accessibility | Best Practices | SEO | FCP | LCP | TBT | CLS | Speed Index |
+|---|---|---|---|---|---|---|---|---|---|
+| **Mobile** | **99** | **100** | **100** | **100** | 1.1 s | 1.1 s | 0 ms | 0.071 | 1.1 s |
+| **Desktop** | **100** | **100** | **100** | **100** | 0.3 s | 0.3 s | 0 ms | 0.004 | 0.3 s |
+
+These are **lab** results (one simulated load). **Field data** (real Chrome users, which Google uses for ranking signals) shows "No Data" until the site has enough traffic.
+
+Remaining, all minor:
+- Mobile CLS 0.071 from the Switzer font swap. It passes the 0.1 threshold; self-hosting the font with a metric-matched fallback would bring it close to 0.
+- The render-blocking CSS costs about 100 ms (estimated).
+- The Fontshare font files have a 7-day cache.
+
+Only the home page was tested on PSI. Run the other key pages (`/services/`, a service page, `/contact/`) the same way.
