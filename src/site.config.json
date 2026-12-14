@@ -4,7 +4,7 @@
   "environment": "production",
   "_environment_help": "production = indexable. staging = noindex on every page + robots.txt blocks all crawling.",
 
-  "siteUrl": "https://trivaro-technologies.onrender.com",
+  "siteUrl": "https://www.trivoratechnologies.com",
   "_siteUrl_help": "Absolute production origin, no trailing slash. Used for canonical, Open Graph, sitemap and schema. Update before launch if the domain differs.",
 
   "siteName": "Trivaro Technologies",

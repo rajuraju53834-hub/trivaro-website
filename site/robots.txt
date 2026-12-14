@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://trivaro-technologies.onrender.com/sitemap.xml
+Sitemap: https://www.trivoratechnologies.com/sitemap.xml
