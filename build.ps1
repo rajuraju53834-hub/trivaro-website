@@ -1,5 +1,5 @@
 # =====================================================================
-# Trivaro Technologies - static site builder (Windows PowerShell 5.1+)
+# Trivora Technologies - static site builder (Windows PowerShell 5.1+)
 #
 #   powershell -ExecutionPolicy Bypass -File build.ps1            -> site/    (production, clean URLs)
 #   powershell -ExecutionPolicy Bypass -File build.ps1 -Preview   -> preview/ (relative links, for file/artifact preview)
@@ -71,7 +71,7 @@ $partials = @{}
 Get-ChildItem (Join-Path $src 'partials') -Filter *.html | ForEach-Object { $partials[$_.BaseName] = Read-Text $_.FullName }
 # footer social links from config (only real profiles)
 $socialDefs = @(@('linkedin','LinkedIn','linkedin'), @('github','GitHub','github'), @('x','X (Twitter)','xsocial'), @('instagram','Instagram','instagram'))
-$socialItems = foreach ($s in $socialDefs) { $u = $cfg.social.($s[0]); if (Has $u) { "<li><a href=""$(Esc $u)"" aria-label=""Trivaro Technologies on $($s[1])"" rel=""noopener me"">{{i:$($s[2])}}</a></li>" } }
+$socialItems = foreach ($s in $socialDefs) { $u = $cfg.social.($s[0]); if (Has $u) { "<li><a href=""$(Esc $u)"" aria-label=""Trivora Technologies on $($s[1])"" rel=""noopener me"">{{i:$($s[2])}}</a></li>" } }
 $partials['social-links'] = if ($socialItems) { '<ul class="socials" aria-label="Social media">' + ($socialItems -join '') + '</ul>' } else { '' }
 $sameAs = @(foreach ($s in $socialDefs) { $u = $cfg.social.($s[0]); if (Has $u) { $u } })
 
@@ -120,7 +120,7 @@ function Get-Head($p, $graphJson) {
   $h.Add('<meta charset="utf-8">')
   $h.Add('<meta name="viewport" content="width=device-width, initial-scale=1">')
   $h.Add("<title>$t</title>")
-  if ($Preview) { $h.Add('<meta name="claude:search" content="Corporate website for Trivaro Technologies, a web and Android app development agency. Visitors browse services, the eight-step delivery process, portfolio, pricing, founders and testimonials, and send a project enquiry. Bright blue, violet and cyan tech theme. Also an agency site, software company website, IT services landing page.">') }
+  if ($Preview) { $h.Add('<meta name="claude:search" content="Corporate website for Trivora Technologies, a web and Android app development agency. Visitors browse services, the eight-step delivery process, portfolio, pricing, founders and testimonials, and send a project enquiry. Bright blue, violet and cyan tech theme. Also an agency site, software company website, IT services landing page.">') }
   $h.Add("<meta name=""description"" content=""$d"">")
   $h.Add("<meta name=""robots"" content=""$robots"">")
   if (-not $p.noindex) { $h.Add("<link rel=""canonical"" href=""$canonical"">") }
@@ -147,13 +147,13 @@ function Get-Head($p, $graphJson) {
   $h.Add("<meta property=""og:image"" content=""$img"">")
   $h.Add("<meta property=""og:image:width"" content=""$($cfg.shareImageWidth)"">")
   $h.Add("<meta property=""og:image:height"" content=""$($cfg.shareImageHeight)"">")
-  $h.Add('<meta property="og:image:alt" content="Trivaro Technologies: web, Android and SEO services">')
+  $h.Add('<meta property="og:image:alt" content="Trivora Technologies: web, Android and SEO services">')
   $h.Add('<meta name="twitter:card" content="summary_large_image">')
   if (Has $cfg.twitterHandle) { $h.Add("<meta name=""twitter:site"" content=""$(Esc $cfg.twitterHandle)"">") }
   $h.Add("<meta name=""twitter:title"" content=""$t"">")
   $h.Add("<meta name=""twitter:description"" content=""$d"">")
   $h.Add("<meta name=""twitter:image"" content=""$img"">")
-  $h.Add('<meta name="twitter:image:alt" content="Trivaro Technologies: web, Android and SEO services">')
+  $h.Add('<meta name="twitter:image:alt" content="Trivora Technologies: web, Android and SEO services">')
   # search engine verification (only when configured)
   if (Has $cfg.verification.google) { $h.Add("<meta name=""google-site-verification"" content=""$(Esc $cfg.verification.google)"">") }
   if (Has $cfg.verification.bing)   { $h.Add("<meta name=""msvalidate.01"" content=""$(Esc $cfg.verification.bing)"">") }
@@ -161,7 +161,7 @@ function Get-Head($p, $graphJson) {
   $a = $cfg.analytics
   if (-not $Preview -and ((Has $a.ga4MeasurementId) -or (Has $a.gtmContainerId) -or (Has $cfg.formEndpoint))) {
     $rt = [ordered]@{ ga4 = "$($a.ga4MeasurementId)"; gtm = "$($a.gtmContainerId)"; requireConsent = [bool]$a.requireConsent; privacyUrl = (Link $byKey['privacy'].path $p.path); formEndpoint = "$($cfg.formEndpoint)" }
-    $h.Add("<script>window.TRIVARO=$(To-Json $rt)</script>")
+    $h.Add("<script>window.TRIVORA=$(To-Json $rt)</script>")
   }
   $h.Add("<script type=""application/ld+json"">$graphJson</script>")
   $h.Add("<script src=""$(Asset 'js/main.js' $p.path)"" defer></script>")
@@ -269,8 +269,8 @@ $sm.Add('</urlset>')
 Write-Text (Join-Path $out 'sitemap.xml') (($sm -join "`n") + "`n")
 $robots = if ($isStaging) { "# STAGING - do not index`nUser-agent: *`nDisallow: /`n" } else { "User-agent: *`nAllow: /`n`nSitemap: $site/sitemap.xml`n" }
 Write-Text (Join-Path $out 'robots.txt') $robots
-$manifest = [ordered]@{ name = $cfg.siteName; short_name = 'Trivaro'; start_url = '/'; display = 'standalone'; background_color = '#FFFFFF'; theme_color = $cfg.themeColor
-  icons = @([ordered]@{ src = '/assets/icons/icon-192.png'; sizes = '192x192'; type = 'image/png' }, [ordered]@{ src = '/assets/icons/trivaro-logo-512.png'; sizes = '512x512'; type = 'image/png' }) }
+$manifest = [ordered]@{ name = $cfg.siteName; short_name = 'Trivora'; start_url = '/'; display = 'standalone'; background_color = '#FFFFFF'; theme_color = $cfg.themeColor
+  icons = @([ordered]@{ src = '/assets/icons/icon-192.png'; sizes = '192x192'; type = 'image/png' }, [ordered]@{ src = '/assets/icons/trivora-logo-512.png'; sizes = '512x512'; type = 'image/png' }) }
 Write-Text (Join-Path $out 'site.webmanifest') (ConvertTo-Json -InputObject $manifest -Depth 5)
 
 Write-Host ("Built {0} pages into {1}" -f $report.Count, $out)
@@ -338,10 +338,10 @@ foreach ($f in $files) {
   }
 }
 $reportDir = Join-Path $root 'reports'; if (-not (Test-Path $reportDir)) { New-Item -ItemType Directory $reportDir | Out-Null }
-$lines = @("Trivaro build check - $(Get-Date -Format 'yyyy-MM-dd HH:mm') - $out", "Pages: $($report.Count)", '')
+$lines = @("Trivora build check - $(Get-Date -Format 'yyyy-MM-dd HH:mm') - $out", "Pages: $($report.Count)", '')
 $lines += $report | ForEach-Object { "  {0,-16} {1,-50} FAQ schema questions: {2}" -f $_.key, $_.file, $_.faqs }
 $lines += '', "PROBLEMS ($($problems.Count)):"; $lines += $problems | ForEach-Object { "  - $_" }
 $lines += '', "NOTES ($($notes.Count)):"; $lines += $notes | ForEach-Object { "  - $_" }
 Write-Text (Join-Path $reportDir $(if ($Preview) { 'build-check-preview.txt' } else { 'build-check.txt' })) ($lines -join "`n")
 $lines | ForEach-Object { Write-Host $_ }
-if ($site -match 'trivaro\.tech' -and -not $Preview) { Write-Host "`nREMINDER: siteUrl is $site - confirm this is your real production domain before launch." -ForegroundColor Yellow }
+if ($site -match 'trivora\.tech' -and -not $Preview) { Write-Host "`nREMINDER: siteUrl is $site - confirm this is your real production domain before launch." -ForegroundColor Yellow }

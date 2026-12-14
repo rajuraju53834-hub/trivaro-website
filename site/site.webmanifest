@@ -1,6 +1,6 @@
 {
-    "name":  "Trivaro Technologies",
-    "short_name":  "Trivaro",
+    "name":  "Trivora Technologies",
+    "short_name":  "Trivora",
     "start_url":  "/",
     "display":  "standalone",
     "background_color":  "#FFFFFF",
@@ -12,7 +12,7 @@
                       "type":  "image/png"
                   },
                   {
-                      "src":  "/assets/icons/trivaro-logo-512.png",
+                      "src":  "/assets/icons/trivora-logo-512.png",
                       "sizes":  "512x512",
                       "type":  "image/png"
                   }

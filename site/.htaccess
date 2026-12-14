@@ -9,7 +9,7 @@ ErrorDocument 404 /404.html
   # Force HTTPS and the www host (change if your canonical domain has no www)
   RewriteCond %{HTTPS} off [OR]
   RewriteCond %{HTTP_HOST} !^www\. [NC]
-  RewriteRule ^ https://www.trivaro.tech%{REQUEST_URI} [L,R=301]
+  RewriteRule ^ https://www.trivoratechnologies.com%{REQUEST_URI} [L,R=301]
 
   # Old .html URLs -> clean URLs
   RewriteRule ^index\.html$            /                        [L,R=301]

@@ -17,7 +17,7 @@ function New-RoundRect($x, $y, $w, $h, $r) {
   $p.AddArc($x, $y, 2 * $r, 2 * $r, 180, 90); $p.AddArc($x + $w - 2 * $r, $y, 2 * $r, 2 * $r, 270, 90)
   $p.AddArc($x + $w - 2 * $r, $y + $h - 2 * $r, 2 * $r, 2 * $r, 0, 90); $p.AddArc($x, $y + $h - 2 * $r, 2 * $r, 2 * $r, 90, 90); $p.CloseFigure(); return $p
 }
-# Draws the Trivaro mark (gradient tile + white T + amber dot) in a square of size $s at x,y
+# Draws the Trivora mark (gradient tile + white T + amber dot) in a square of size $s at x,y
 function Draw-Mark($g, $x, $y, $s, $rounded) {
   $u = $s / 40.0
   $brush = New-Brush $s $s
@@ -38,7 +38,7 @@ function Save-Icon($size, $name, $rounded) {
 Save-Icon 32 'favicon-32.png' $true
 Save-Icon 180 'apple-touch-icon.png' $false   # iOS applies its own rounding
 Save-Icon 192 'icon-192.png' $true
-Save-Icon 512 'trivaro-logo-512.png' $true
+Save-Icon 512 'trivora-logo-512.png' $true
 
 # Social share image 1200x630
 $W = 1200; $H = 630
@@ -56,13 +56,13 @@ $fHead = New-Object System.Drawing.Font($fontFam, 64, [System.Drawing.FontStyle]
 $fSub = New-Object System.Drawing.Font($fontFam, 28, [System.Drawing.FontStyle]::Regular, [System.Drawing.GraphicsUnit]::Pixel)
 $white = [System.Drawing.Brushes]::White
 $muted = New-Object System.Drawing.SolidBrush ([System.Drawing.Color]::FromArgb(182, 194, 217))
-$g.DrawString('Trivaro Technologies', $fBrand, $white, 205, 116)
+$g.DrawString('Trivora Technologies', $fBrand, $white, 205, 116)
 $g.DrawString("Engineering digital experiences`nthat grow your business.", $fHead, $white, (New-Object System.Drawing.RectangleF 84, 250, 1050, 200))
 $dot = '  ' + [char]0x00B7 + '  '; $g.DrawString(('Web apps', 'Android apps', 'Websites', 'UI/UX', 'SEO') -join $dot, $fSub, $muted, 89, 480)
 $bar = New-Brush 1200 8; $g.FillRectangle($bar, 0, 622, 1200, 8)
 $enc = [System.Drawing.Imaging.ImageCodecInfo]::GetImageEncoders() | Where-Object { $_.MimeType -eq 'image/jpeg' }
 $ep = New-Object System.Drawing.Imaging.EncoderParameters 1
 $ep.Param[0] = New-Object System.Drawing.Imaging.EncoderParameter ([System.Drawing.Imaging.Encoder]::Quality), 82L
-$bmp.Save((Join-Path $og 'trivaro-technologies-og.jpg'), $enc, $ep)
+$bmp.Save((Join-Path $og 'trivora-technologies-og.jpg'), $enc, $ep)
 $g.Dispose(); $bmp.Dispose()
 Get-ChildItem $icons, $og | Select-Object Name, Length | Format-Table -AutoSize

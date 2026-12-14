@@ -2,7 +2,7 @@
 # Render can't run PowerShell, so build locally first (build.ps1), then commit site/ and push.
 services:
   - type: web
-    name: trivaro-technologies
+    name: trivaro-technologies  # Render service name (keeps the existing site). Do not rename: a new name creates a new service.
     runtime: static
     buildCommand: echo "Serving prebuilt site/ folder"
     staticPublishPath: ./site

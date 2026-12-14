@@ -1,16 +1,16 @@
-/* Trivaro Technologies — site interactions (vanilla JS, no dependencies) */
+/* Trivora Technologies — site interactions (vanilla JS, no dependencies) */
 (function () {
   'use strict';
   const $ = (s, c = document) => c.querySelector(s);
   const $$ = (s, c = document) => Array.from(c.querySelectorAll(s));
   const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-  const CFG = window.TRIVARO || {};
+  const CFG = window.TRIVORA || {};
 
   /* ---------- Analytics (GA4 / GTM), consent-aware, IDs come from site.config.json ---------- */
   window.dataLayer = window.dataLayer || [];
   const hasAnalytics = !!(CFG.ga4 || CFG.gtm);
   let analyticsLoaded = false;
-  const CONSENT_KEY = 'trivaro-consent';
+  const CONSENT_KEY = 'trivora-consent';
   const getConsent = () => { try { return localStorage.getItem(CONSENT_KEY); } catch (e) { return null; } };
   const setConsent = (v) => { try { localStorage.setItem(CONSENT_KEY, v); } catch (e) { /* storage blocked */ } };
   const loadScript = (src) => { const s = document.createElement('script'); s.async = true; s.src = src; document.head.appendChild(s); };
@@ -35,7 +35,7 @@
     window.dataLayer.push(Object.assign({ event: name }, params));
     if (window.gtag && CFG.ga4) window.gtag('event', name, params);
   }
-  window.trivaroTrack = track;
+  window.trivoraTrack = track;
   if (hasAnalytics) {
     const choice = getConsent();
     if (!CFG.requireConsent || choice === 'granted') loadAnalytics();
